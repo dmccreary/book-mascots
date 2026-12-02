@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/book-mascots/)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -49,13 +50,15 @@ cd book-mascots
 ### Install Dependencies
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Serve Locally
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open [http://localhost:8000](http://localhost:8000) in your browser.
@@ -155,6 +158,7 @@ This project is built on top of an excellent open-source stack:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Theme used for the gallery
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[GitHub Pages](https://pages.github.com/)** — Free hosting for the published site
 - **[Claude Code](https://claude.ai/code)** by Anthropic — Used to author the `update-mascots` skill, the mascot ideas catalog, and much of the supporting copy
 
